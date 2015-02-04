@@ -29,3 +29,27 @@ https://www.amazon.de/gp/product/B00J93R7XM/ref=oh_aui_detailpage_o04_s01?ie=UTF
 
 Case (EUR 8,45):
 http://www.amazon.de/gp/product/B005EB9YDY?psc=1&redirect=true&ref_=oh_aui_detailpage_o05_s00
+
+![](https://images-na.ssl-images-amazon.com/images/I/413dB0h98LL._SY90_.jpg)
+
+RJ45 Stecker auf Buchse LAN (2,49 EUR):
+http://www.amazon.de/gp/product/B00NMD5FSO?psc=1&redirect=true&ref_=oh_aui_detailpage_o03_s00
+
+![](https://images-na.ssl-images-amazon.com/images/I/31lpMwETtLL._SX90_.jpg)
+
+USB Panel Mount Micro-B zu Standard-B Adapter (3,95 EUR):
+https://www.amazon.de/gp/product/B00H8N3E6Y/ref=oh_aui_detailpage_o02_s00?ie=UTF8&psc=1
+
+![](https://images-na.ssl-images-amazon.com/images/I/413zrFFVGnL._SY90_.jpg)
+
+3 von 3V Drucktaster Taster Klingeltaster Klingelknopf Blau Led ?12mm Silberfarbe (EUR 3x3,79)
+https://www.amazon.de/gp/product/B00JFTAJT4/ref=oh_aui_detailpage_o01_s00?ie=UTF8&psc=1
+
+3x Resistor/Widerstand 1kOhm
+
+1x Powerswitch
+
+1x Vistaton Speaker
+
+1x Sparkfun Amplifier
+
