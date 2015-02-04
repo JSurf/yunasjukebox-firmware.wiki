@@ -49,7 +49,10 @@ https://www.amazon.de/gp/product/B00JFTAJT4/ref=oh_aui_detailpage_o01_s00?ie=UTF
 
 1x Powerswitch
 
-1x Vistaton Speaker
+1x Lautstärkeregler
 
-1x Sparkfun Amplifier
+1x Visaton FR 10 HM Breitbandlautsprecher 8 Ω (EUR 5,49 EUR):
+http://www.conrad.de/ce/de/product/303660/Visaton-FR-10-HM-Breitbandlautsprecher-8-?ref=searchDetail
 
+1x Sparkfun Amplifier (EUR 6,65):
+https://www.tinkersoup.de/mono-audio-amp-breakout-tpa2005d1/a-751/ 
