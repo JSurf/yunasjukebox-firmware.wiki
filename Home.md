@@ -45,7 +45,7 @@ https://www.amazon.de/gp/product/B00H8N3E6Y/ref=oh_aui_detailpage_o02_s00?ie=UTF
 3 von 3V Drucktaster Taster Klingeltaster Klingelknopf Blau Led ?12mm Silberfarbe (EUR 3x3,79)
 https://www.amazon.de/gp/product/B00JFTAJT4/ref=oh_aui_detailpage_o01_s00?ie=UTF8&psc=1
 
-3x Resistor/Widerstand 1kOhm
+3x Widerstand 1kOhm
 
 1x Powerswitch
 
