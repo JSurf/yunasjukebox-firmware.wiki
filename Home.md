@@ -49,7 +49,11 @@ https://www.amazon.de/gp/product/B00JFTAJT4/ref=oh_aui_detailpage_o01_s00?ie=UTF
 
 1x Powerswitch
 
-1x Lautstärkeregler
+1x Lautstärkeregler (EUR 0,83)
+http://www.conrad.de/ce/de/product/452867/TT-Electronics-AB-Leitplastik-Potentiometer-16-mm-P160KNP-0FC20-B-10-KR-seitlich-einstellbar-lin-10-k-20-
+
+1x Kappe für Lautstärkeregler (EUR 1,88)
+http://www.conrad.de/ce/de/product/183847/Mentor-Messgeraeteknopf-5216191-Glatt-Aluminium-Achs-Durchmesser-6-mm
 
 1x Visaton FR 10 HM Breitbandlautsprecher 8 Ω (EUR 5,49 EUR):
 http://www.conrad.de/ce/de/product/303660/Visaton-FR-10-HM-Breitbandlautsprecher-8-?ref=searchDetail
