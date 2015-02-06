@@ -1,1 +1,1 @@
-Welcome to the yunasjukebox-firmware wiki!
+Kids MP3 Player based on Rasberry Pi and RFID
