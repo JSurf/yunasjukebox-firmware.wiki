@@ -58,3 +58,7 @@ http://www.conrad.de/ce/de/product/303660/Visaton-FR-10-HM-Breitbandlautsprecher
 
 1x Sparkfun Amplifier (EUR 6,65):
 https://www.tinkersoup.de/mono-audio-amp-breakout-tpa2005d1/a-751/ 
+
+RFID Cards EM4100 10x (EUR 5,69 EUR):
+http://www.ebay.de/itm/10x-RFID-Transponder-Codeschloss-Keyfob-card-125Khz-EM4100-Kellnerschlussel-/251814836334?pt=LH_DefaultDomain_77&hash=item3aa155786e
+
