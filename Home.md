@@ -1,6 +1,6 @@
 Kids MP3 Player based on Rasberry Pi and RFID
 
-Play/Pause-Button Previous/Next Track Button, RFID detection area: 
+On/Off Switch, Volume Control, Play/Pause-Button, Previous/Next Track Button, RFID detection area: 
 ![](https://raw.githubusercontent.com/JSurf/yunasjukebox-firmware/gh-pages/images/jukebox/player1.jpg)
 
 Raspberry PI inside:
